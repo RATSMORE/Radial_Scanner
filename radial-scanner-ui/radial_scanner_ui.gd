@@ -36,10 +36,10 @@ func _on_scan_pressed() -> void:
 	
 	
 	if (imager_return_code == 2):
-		image.texture = ImageTexture.create_from_image(Image.load_from_file(imager_path.get_base_dir().path_join("Scan.png"))) #TODO: set path_join to output_name + ".png"
+		image.texture = ImageTexture.create_from_image(Image.load_from_file(imager_path.get_base_dir().path_join(output_name + ".png"))) #TODO: set path_join to output_name + ".png"
 		print("Successfully imported " + output_name + " geometry")
 	else:
-		print("Eror: Imager return code = " + str(imager_return_code))
+		print("Error: Imager return code = " + str(imager_return_code))
 
 
 # Handlers for editing the menu inputs

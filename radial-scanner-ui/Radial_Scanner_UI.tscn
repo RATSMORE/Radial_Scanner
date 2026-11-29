@@ -107,7 +107,7 @@ vertical_alignment = 1
 [node name="Theta_Res" type="LineEdit" parent="UI_Fullscreen/MarginContainer/Interactable_Image_Split/Interactables_and_Texts/Entire_Menu/Menu_Options/Theta_options" unique_id=448948016]
 layout_mode = 2
 size_flags_horizontal = 8
-placeholder_text = "10"
+placeholder_text = "36"
 alignment = 1
 
 [node name="Z_options" type="HBoxContainer" parent="UI_Fullscreen/MarginContainer/Interactable_Image_Split/Interactables_and_Texts/Entire_Menu/Menu_Options" unique_id=2065937942]
