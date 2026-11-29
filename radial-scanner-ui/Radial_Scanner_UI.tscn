@@ -1,0 +1,151 @@
+[gd_scene format=3 uid="uid://dyofvo310b5oy"]
+
+[ext_resource type="Script" uid="uid://baovoyqqc4war" path="res://radial_scanner_ui.gd" id="1_6hila"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_fbve6"]
+bg_color = Color(0.05710119, 0.23711306, 0.2352049, 1)
+
+[node name="Control" type="Control" unique_id=1049092074]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_6hila")
+
+[node name="UI_Fullscreen" type="PanelContainer" parent="." unique_id=1479196080]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_styles/panel = SubResource("StyleBoxFlat_fbve6")
+
+[node name="MarginContainer" type="MarginContainer" parent="UI_Fullscreen" unique_id=1013989433]
+layout_mode = 2
+theme_override_constants/margin_left = 40
+theme_override_constants/margin_top = 40
+theme_override_constants/margin_right = 40
+theme_override_constants/margin_bottom = 40
+
+[node name="Interactable_Image_Split" type="HBoxContainer" parent="UI_Fullscreen/MarginContainer" unique_id=635614521]
+layout_mode = 2
+theme_override_constants/separation = 30
+
+[node name="Interactables_and_Texts" type="VBoxContainer" parent="UI_Fullscreen/MarginContainer/Interactable_Image_Split" unique_id=1213841908]
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_constants/separation = 30
+
+[node name="Title_Block" type="Label" parent="UI_Fullscreen/MarginContainer/Interactable_Image_Split/Interactables_and_Texts" unique_id=610498482]
+layout_mode = 2
+size_flags_vertical = 2
+theme_override_font_sizes/font_size = 30
+text = "RADIAL SCANNER UI"
+horizontal_alignment = 1
+
+[node name="Entire_Menu" type="VBoxContainer" parent="UI_Fullscreen/MarginContainer/Interactable_Image_Split/Interactables_and_Texts" unique_id=1679604869]
+layout_mode = 2
+size_flags_vertical = 6
+
+[node name="Menu_Options" type="VBoxContainer" parent="UI_Fullscreen/MarginContainer/Interactable_Image_Split/Interactables_and_Texts/Entire_Menu" unique_id=417816782]
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 10
+
+[node name="Label" type="Label" parent="UI_Fullscreen/MarginContainer/Interactable_Image_Split/Interactables_and_Texts/Entire_Menu/Menu_Options" unique_id=41872091]
+layout_mode = 2
+theme_override_font_sizes/font_size = 30
+text = "Options:"
+horizontal_alignment = 1
+
+[node name="Output_Name" type="HBoxContainer" parent="UI_Fullscreen/MarginContainer/Interactable_Image_Split/Interactables_and_Texts/Entire_Menu/Menu_Options" unique_id=438546959]
+layout_mode = 2
+theme_override_constants/separation = 15
+
+[node name="Name_Label" type="Label" parent="UI_Fullscreen/MarginContainer/Interactable_Image_Split/Interactables_and_Texts/Entire_Menu/Menu_Options/Output_Name" unique_id=137707883]
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_font_sizes/font_size = 20
+text = "Output filename (omit .stl)"
+vertical_alignment = 1
+
+[node name="Name_Input" type="LineEdit" parent="UI_Fullscreen/MarginContainer/Interactable_Image_Split/Interactables_and_Texts/Entire_Menu/Menu_Options/Output_Name" unique_id=750414752]
+layout_mode = 2
+size_flags_horizontal = 3
+placeholder_text = "default"
+alignment = 1
+
+[node name="Device_Selection" type="HBoxContainer" parent="UI_Fullscreen/MarginContainer/Interactable_Image_Split/Interactables_and_Texts/Entire_Menu/Menu_Options" unique_id=1768534856]
+layout_mode = 2
+
+[node name="Device_Label" type="Label" parent="UI_Fullscreen/MarginContainer/Interactable_Image_Split/Interactables_and_Texts/Entire_Menu/Menu_Options/Device_Selection" unique_id=826433278]
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_font_sizes/font_size = 20
+text = "Scanning Device COM"
+vertical_alignment = 1
+
+[node name="Device" type="LineEdit" parent="UI_Fullscreen/MarginContainer/Interactable_Image_Split/Interactables_and_Texts/Entire_Menu/Menu_Options/Device_Selection" unique_id=1395120177]
+layout_mode = 2
+placeholder_text = "1"
+alignment = 1
+
+[node name="Theta_options" type="HBoxContainer" parent="UI_Fullscreen/MarginContainer/Interactable_Image_Split/Interactables_and_Texts/Entire_Menu/Menu_Options" unique_id=2045070448]
+layout_mode = 2
+theme_override_constants/separation = 15
+
+[node name="Theta_Res_Label" type="Label" parent="UI_Fullscreen/MarginContainer/Interactable_Image_Split/Interactables_and_Texts/Entire_Menu/Menu_Options/Theta_options" unique_id=62516836]
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_font_sizes/font_size = 20
+text = "Theta Resolution (# angles)"
+vertical_alignment = 1
+
+[node name="Theta_Res" type="LineEdit" parent="UI_Fullscreen/MarginContainer/Interactable_Image_Split/Interactables_and_Texts/Entire_Menu/Menu_Options/Theta_options" unique_id=448948016]
+layout_mode = 2
+size_flags_horizontal = 8
+placeholder_text = "10"
+alignment = 1
+
+[node name="Z_options" type="HBoxContainer" parent="UI_Fullscreen/MarginContainer/Interactable_Image_Split/Interactables_and_Texts/Entire_Menu/Menu_Options" unique_id=2065937942]
+layout_mode = 2
+
+[node name="Z_Res_Label" type="Label" parent="UI_Fullscreen/MarginContainer/Interactable_Image_Split/Interactables_and_Texts/Entire_Menu/Menu_Options/Z_options" unique_id=293687753]
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_font_sizes/font_size = 20
+text = "Z resolution (cm)"
+vertical_alignment = 1
+
+[node name="Z_Res" type="LineEdit" parent="UI_Fullscreen/MarginContainer/Interactable_Image_Split/Interactables_and_Texts/Entire_Menu/Menu_Options/Z_options" unique_id=2080746713]
+layout_mode = 2
+size_flags_horizontal = 10
+placeholder_text = "3"
+alignment = 1
+
+[node name="Scan" type="Button" parent="UI_Fullscreen/MarginContainer/Interactable_Image_Split/Interactables_and_Texts/Entire_Menu" unique_id=906161776]
+custom_minimum_size = Vector2(350, 0)
+layout_mode = 2
+size_flags_horizontal = 6
+text = "Scan"
+
+[node name="Author" type="Label" parent="UI_Fullscreen/MarginContainer/Interactable_Image_Split/Interactables_and_Texts" unique_id=1623357091]
+layout_mode = 2
+size_flags_vertical = 10
+theme_override_font_sizes/font_size = 30
+text = "RATSMORE"
+
+[node name="Output_Image" type="TextureRect" parent="UI_Fullscreen/MarginContainer/Interactable_Image_Split" unique_id=1299416825]
+custom_minimum_size = Vector2(400, 400)
+layout_mode = 2
+size_flags_horizontal = 10
+size_flags_vertical = 4
+
+[connection signal="text_changed" from="UI_Fullscreen/MarginContainer/Interactable_Image_Split/Interactables_and_Texts/Entire_Menu/Menu_Options/Output_Name/Name_Input" to="." method="_on_name_input_text_changed"]
+[connection signal="text_changed" from="UI_Fullscreen/MarginContainer/Interactable_Image_Split/Interactables_and_Texts/Entire_Menu/Menu_Options/Device_Selection/Device" to="." method="_on_device_text_changed"]
+[connection signal="text_changed" from="UI_Fullscreen/MarginContainer/Interactable_Image_Split/Interactables_and_Texts/Entire_Menu/Menu_Options/Theta_options/Theta_Res" to="." method="_on_theta_res_text_changed"]
+[connection signal="text_changed" from="UI_Fullscreen/MarginContainer/Interactable_Image_Split/Interactables_and_Texts/Entire_Menu/Menu_Options/Z_options/Z_Res" to="." method="_on_z_res_text_changed"]
+[connection signal="pressed" from="UI_Fullscreen/MarginContainer/Interactable_Image_Split/Interactables_and_Texts/Entire_Menu/Scan" to="." method="_on_scan_pressed"]
