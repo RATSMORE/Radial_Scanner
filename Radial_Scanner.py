@@ -49,8 +49,8 @@ else:
     plt.savefig(image_dir)
     
     
-    if __name__ == "__main__": # Would only occur if this script is being run independently and without the UI
-        plt.show()
+    #if __name__ == "__main__": # Would only occur if this script is being run independently and without the UI
+    #    plt.show()
     sys.exit(2)
 
 
